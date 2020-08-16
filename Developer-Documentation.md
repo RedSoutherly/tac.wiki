@@ -24,8 +24,6 @@ The game save is loaded at every main menu and autosaved at every lobby screen. 
 ### Debug Mode:
 If you set your player name as "debug", in the lobby screen, main gameplay screen and scenario screen there is a button "vars", that allows you to change the game play variables, balance, pay rate (currently $5), order size, incorrect item chance, missing item chance and the order item complexity (how complex the game is) - plain items with labels, 
 
-the order item complexity increases every 5 rounds up until it reaches its most complex level.
-
 ## Future Development:
 ### Graphical Design and UI:
 The game currently runs with a very simple UI consisting of mostly text with a couple of buttons. For our beta implementation we would like to introduce a polished set of sprites and graphical changes, where items in our game will be manipulatable. This will add complexity to the game as now items will be visually compared to a list rather than simply comparing two lists.
